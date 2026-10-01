@@ -74,6 +74,21 @@
       id: "Kumpulan tool buatan sendiri: port & host scanner, pengunduh media untuk situs SPA, orkestrator backup terenkripsi, dan helper migrasi server.",
       en: "A set of self-built tools: a port and host scanner, a media downloader for SPA sites, an encrypted backup orchestrator, and a server migration helper."
     },
+    "proj4.title": { id: "OSINT Toolkit", en: "OSINT Toolkit" },
+    "proj4.desc": {
+      id: "Toolkit OSINT modular (25 modul: DNS, TLS, subdomain, geolokasi, kebocoran kredensial) dengan CLI dan Web UI, plus laporan Markdown/HTML/JSON. Modul yang butuh API key diganti sumber gratis.",
+      en: "Modular OSINT toolkit (25 modules: DNS, TLS, subdomains, geolocation, credential-leak checks) with both CLI and Web UI, plus Markdown/HTML/JSON reports. Keyed modules replaced with free sources."
+    },
+    "proj5.title": { id: "Backupkit — Backup Terverifikasi", en: "Backupkit — Verified Backups" },
+    "proj5.desc": {
+      id: "Alat backup berlapis: snapshot SQLite konsisten, manifest sha256 per berkas, enkripsi GPG, target lokal/rclone dengan rotasi, dan uji-restore yang membuktikan arsip benar-benar bisa dipulihkan.",
+      en: "Layered backup tool: consistent SQLite snapshots, per-file sha256 manifest, GPG encryption, local/rclone targets with rotation, and restore tests proving the archive can actually be recovered."
+    },
+    "proj6.title": { id: "Hardening Audit — Baseline Keamanan", en: "Hardening Audit — Security Baseline" },
+    "proj6.desc": {
+      id: "Audit keamanan server Linux secara read-only: 23 pemeriksaan (SSH, akun & sudo, port/firewall, izin berkas, sysctl, pembaruan) dengan skor, temuan berprioritas, dan langkah perbaikan. Siap dipakai di CI.",
+      en: "Read-only Linux server security audit: 23 checks (SSH, accounts & sudo, ports/firewall, file permissions, sysctl, updates) with a score, prioritized findings, and remediation steps. CI-ready."
+    },
     "link.demo":   { id: "Demo",   en: "Demo" },
     "link.source": { id: "Source", en: "Source" },
 
