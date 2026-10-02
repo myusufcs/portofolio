@@ -89,6 +89,31 @@
       id: "Audit keamanan server Linux secara read-only: 23 pemeriksaan (SSH, akun & sudo, port/firewall, izin berkas, sysctl, pembaruan) dengan skor, temuan berprioritas, dan langkah perbaikan. Siap dipakai di CI.",
       en: "Read-only Linux server security audit: 23 checks (SSH, accounts & sudo, ports/firewall, file permissions, sysctl, updates) with a score, prioritized findings, and remediation steps. CI-ready."
     },
+    "proj7.title": { id: "Confcheck — Audit Konfigurasi Perangkat", en: "Confcheck — Device Config Audit" },
+    "proj7.desc": {
+      id: "Audit konfigurasi Cisco IOS & MikroTik RouterOS lewat 19 aturan (telnet, SNMP default, firewall, password terenkripsi). Parser mengubah sintaks vendor jadi fakta ternormalisasi, lengkap dengan perintah perbaikannya.",
+      en: "Config auditing for Cisco IOS & MikroTik RouterOS via 19 rules (telnet, default SNMP, firewall, password encryption). The parser normalizes vendor syntax into facts, with remediation commands for each finding."
+    },
+    "proj8.title": { id: "Netdiag — Diagnosa Konektivitas", en: "Netdiag — Connectivity Diagnostics" },
+    "proj8.desc": {
+      id: "Satu perintah untuk 7 pemeriksaan: DNS & konsistensi antar resolver, packet loss/jitter, jalur per-hop dengan ASN, MTU path, TLS, dan waterfall HTTP (DNS→TCP→TLS→TTFB). Menunjuk lapisan mana yang bermasalah.",
+      en: "One command, seven probes: DNS plus cross-resolver consistency, packet loss/jitter, per-hop path with ASN, path MTU, TLS, and an HTTP waterfall (DNS→TCP→TLS→TTFB). It points at which layer is at fault."
+    },
+    "proj9.title": { id: "Netscout — Inventaris & Topologi", en: "Netscout — Inventory & Topology" },
+    "proj9.desc": {
+      id: "Inventaris jaringan: ping sweep, identitas perangkat lewat SNMP, MAC serta vendor dari tabel ARP, lalu diagram topologi SVG otomatis. Codec SNMPv2c ditulis dari nol tanpa dependensi.",
+      en: "Network inventory: ping sweep, device identity over SNMP, MAC and vendor from the ARP table, then an auto-generated SVG topology diagram. The SNMPv2c codec is written from scratch with no dependencies."
+    },
+    "proj10.title": { id: "Certwatch — Pemantau Sertifikat", en: "Certwatch — Certificate Monitor" },
+    "proj10.desc": {
+      id: "Memantau masa berlaku sertifikat TLS banyak host sekaligus, dengan peringatan berjenjang dan deteksi perubahan sertifikat lewat sidik jari. Laporan CSV/JSON, siap dijalankan lewat cron.",
+      en: "Monitors TLS certificate expiry across many hosts, with tiered warnings and change detection via fingerprint. CSV/JSON reports, ready to run from cron."
+    },
+    "proj11.title": { id: "Homelab Stack — Infrastruktur Satu Perintah", en: "Homelab Stack — One-Command Infrastructure" },
+    "proj11.desc": {
+      id: "Seluruh infrastruktur dalam satu perintah: reverse proxy dengan TLS otomatis, aplikasi, PostgreSQL, dan monitoring Prometheus + Grafana. Ada skrip verifikasi 20 pemeriksaan end-to-end yang juga dijalankan otomatis di CI.",
+      en: "A whole infrastructure in one command: reverse proxy with automatic TLS, an app, PostgreSQL, and Prometheus + Grafana monitoring. Ships a 20-check end-to-end verification script that also runs in CI."
+    },
     "link.demo":   { id: "Demo",   en: "Demo" },
     "link.source": { id: "Source", en: "Source" },
 
