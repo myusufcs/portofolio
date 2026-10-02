@@ -1,7 +1,7 @@
 # Portofolio — M Yusuf Chairul Saleh
 
 Situs portofolio pribadi satu halaman, tanpa dependency dan tanpa build step.
-Live: https://nullbyte12007.github.io/portofolio/
+Live: https://myusufcs.github.io/portofolio/
 
 ## Struktur
 
