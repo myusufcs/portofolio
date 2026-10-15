@@ -114,6 +114,11 @@
       id: "Seluruh infrastruktur dalam satu perintah: reverse proxy dengan TLS otomatis, aplikasi, PostgreSQL, dan monitoring Prometheus + Grafana. Ada skrip verifikasi 20 pemeriksaan end-to-end yang juga dijalankan otomatis di CI.",
       en: "A whole infrastructure in one command: reverse proxy with automatic TLS, an app, PostgreSQL, and Prometheus + Grafana monitoring. Ships a 20-check end-to-end verification script that also runs in CI."
     },
+    "proj12.title": { id: "Tokoku Android — Klien Native Compose", en: "Tokoku Android — Native Compose Client" },
+    "proj12.desc": {
+      id: "Klien Android native (Kotlin + Jetpack Compose) untuk backend Tokoku: katalog, keranjang, checkout, riwayat pesanan, dan akun. Bicara ke REST API dengan Bearer token, bukan WebView — sesi 401 otomatis dibersihkan dan aplikasi kembali ke layar masuk.",
+      en: "Native Android client (Kotlin + Jetpack Compose) for the Tokoku backend: catalog, cart, checkout, order history, and account. Talks to the REST API with a Bearer token — no WebView; a 401 clears the session and returns the app to the sign-in screen."
+    },
     "link.demo":   { id: "Demo",   en: "Demo" },
     "link.source": { id: "Source", en: "Source" },
 
