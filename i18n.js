@@ -119,6 +119,31 @@
       id: "Klien Android native (Kotlin + Jetpack Compose) untuk backend Tokoku: katalog, keranjang, checkout, riwayat pesanan, dan akun. Bicara ke REST API dengan Bearer token, bukan WebView — sesi 401 otomatis dibersihkan dan aplikasi kembali ke layar masuk.",
       en: "Native Android client (Kotlin + Jetpack Compose) for the Tokoku backend: catalog, cart, checkout, order history, and account. Talks to the REST API with a Bearer token — no WebView; a 401 clears the session and returns the app to the sign-in screen."
     },
+    "proj13.title": { id: "Command Code Shared — Dashboard & Proxy API", en: "Command Code Shared — Dashboard & API Proxy" },
+    "proj13.desc": {
+      id: "Dashboard usage ala Command Code Studio plus proxy API OpenAI/Anthropic-compatible untuk dipakai bareng: API key per pengguna, pencatatan token dan biaya, rekonsiliasi usage ke akun asli, semuanya di server Node.js + SQLite.",
+      en: "A Command Code Studio-style usage dashboard plus an OpenAI/Anthropic-compatible API proxy for shared use: per-user API keys, token and cost tracking, and usage reconciliation against the primary account — all on a Node.js + SQLite server."
+    },
+    "proj14.title": { id: "wa-cmd-bot — Bot WhatsApp & Telegram untuk Command Code", en: "wa-cmd-bot — WhatsApp & Telegram Bot for Command Code" },
+    "proj14.desc": {
+      id: "Jembatan WhatsApp & Telegram ke Command Code CLI: sesi obrolan persisten, antrean serial, lampiran, perintah superadmin (seperti !model, !usage, !status), reconnect otomatis, plus CLI kirim pesan untuk notifikasi.",
+      en: "WhatsApp & Telegram bridge to the Command Code CLI: persistent chat sessions, a serial queue, attachments, superadmin commands (such as !model, !usage, !status), automatic reconnect, and a send CLI for notifications."
+    },
+    "proj15.title": { id: "wa-9router-bot — Bot WhatsApp untuk 9router", en: "wa-9router-bot — WhatsApp Bot for 9router" },
+    "proj15.desc": {
+      id: "Bot WhatsApp & Telegram dengan otak endpoint lokal 9router (OpenAI-compatible): riwayat percakapan per channel, ganti model lewat chat, lampiran teks, dan restart aman lewat control socket.",
+      en: "WhatsApp & Telegram bot backed by a local 9router endpoint (OpenAI-compatible): per-channel conversation history, model switching from chat, text attachments, and safe restarts over a control socket."
+    },
+    "proj16.title": { id: "freellmapi — Deploy Lokal via Docker Compose", en: "freellmapi — Local Deployment via Docker Compose" },
+    "proj16.desc": {
+      id: "Docker Compose stack untuk menjalankan FreeLLMAPI di lokal: konfigurasi API terenkripsi, port yang bind hanya ke localhost, healthcheck, dan volume data persisten.",
+      en: "Docker Compose stack to run FreeLLMAPI locally: encrypted API configuration, localhost-only port binding, a healthcheck, and a persistent data volume."
+    },
+    "proj17.title": { id: "OS Migration — Backup & Restore", en: "OS Migration — Backup & Restore" },
+    "proj17.desc": {
+      id: "Skrip backup dan restore Ubuntu: arsip rootfs zstd, inventaris paket dan service, restore selektif lintas distro, serta ISO LordOS auto-restore yang memulihkan data home otomatis.",
+      en: "Ubuntu backup and restore scripts: zstd rootfs archives, package and service inventory, selective cross-distro restore, and a LordOS auto-restore ISO that brings home data back automatically."
+    },
     "link.demo":   { id: "Demo",   en: "Demo" },
     "link.source": { id: "Source", en: "Source" },
 
